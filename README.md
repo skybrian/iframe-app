@@ -1,10 +1,14 @@
 # iframe-app
 
-A TypeScript monorepo for developing and testing iframe-based applications.
+A small protocol for discovering and controlling web apps embedded in iframes.
+Start with the [v1 specification](spec/protocol.md) (draft for review).
 
 ## Scope
 
-This repository provides workspace structure for sample applications, a test device, and a protocol package. Protocol behavior and specifications are intentionally not defined here; the `spec/` directory is reserved for a separately authored specification.
+Hosts and apps can implement the protocol independently, without a shared
+framework. The workspaces are reserved for validation schemas, sample apps
+for testing hosts, and a test device for exercising apps. None are required
+to implement the specification.
 
 ## Requirements
 
