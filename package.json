@@ -1,17 +1,25 @@
 {
   "name": "@skybrian/iframe-app",
   "private": true,
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
   "type": "module",
   "workspaces": [
     "apps/*",
     "packages/*"
   ],
-  "scripts": {
-    "test": "bun test",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
-  },
   "devDependencies": {
     "typescript": "^5.8.3",
-    "@types/bun": "^1.2.15"
+    "@types/bun": "^1.2.15",
+    "@playwright/test": "^1.51.0",
+    "preact": "^10.26.4"
+  },
+  "exports": {
+    ".": "./packages/protocol/src/index.ts"
+  },
+  "dependencies": {
+    "valibot": "^1.0.0"
   }
 }

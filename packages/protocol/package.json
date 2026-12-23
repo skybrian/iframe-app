@@ -1,5 +1,11 @@
 {
   "name": "@skybrian/iframe-app-protocol",
-  "private": true,
-  "type": "module"
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "valibot": "^1.0.0"
+  }
 }
