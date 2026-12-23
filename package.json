@@ -5,6 +5,7 @@
     "build": "bun scripts/build.ts",
     "serve": "bun scripts/serve.ts",
     "test": "bun test",
+    "test:browser": "playwright test",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "type": "module",
