@@ -1,6 +1,13 @@
 import { copyFile, mkdir, rm } from "node:fs/promises";
 
-const pages = [["sample-apps", "diagnostics", "Diagnostics"]] as const;
+const pages = [
+  ["sample-apps", "index", "Sample apps"],
+  ["sample-apps", "clock", "Clock"],
+  ["sample-apps", "carousel", "Carousel"],
+  ["sample-apps", "unresponsive", "Silent page"],
+  ["sample-apps", "misbehaving", "Fault injection"],
+  ["sample-apps", "diagnostics", "Diagnostics"],
+] as const;
 
 export async function build() {
   const origin = process.env.TRUSTED_HOST_ORIGIN ?? "";
