@@ -1,6 +1,7 @@
 import { copyFile, mkdir, rm } from "node:fs/promises";
 
 const pages = [
+  ["test-device", "index", "Test device"],
   ["sample-apps", "index", "Sample apps"],
   ["sample-apps", "clock", "Clock"],
   ["sample-apps", "carousel", "Carousel"],
