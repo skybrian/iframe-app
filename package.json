@@ -2,6 +2,8 @@
   "name": "@skybrian/iframe-app",
   "private": true,
   "scripts": {
+    "build": "bun scripts/build.ts",
+    "serve": "bun scripts/serve.ts",
     "test": "bun test",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },

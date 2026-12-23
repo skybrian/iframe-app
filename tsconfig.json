@@ -4,9 +4,17 @@
     "module": "Preserve",
     "moduleResolution": "Bundler",
     "strict": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
     "noEmit": true,
     "skipLibCheck": true,
     "types": ["bun"]
   },
-  "include": ["apps/**/*.ts", "packages/**/*.ts", "test/**/*.ts"]
+  "include": [
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "scripts/**/*.ts",
+    "packages/**/*.ts",
+    "test/**/*.ts"
+  ]
 }
